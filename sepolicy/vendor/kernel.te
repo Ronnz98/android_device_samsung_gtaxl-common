@@ -13,3 +13,6 @@ allow kernel { app_efs_file efs_file battery_efs_file }:dir { search open read }
 allow kernel { app_efs_file efs_file battery_efs_file }:file { open read write };
 
 r_dir_file(kernel, wifi_efs_file);
+
+allow kernel mediaprovider_app:fd use;
+
